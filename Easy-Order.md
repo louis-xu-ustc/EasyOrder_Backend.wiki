@@ -8,6 +8,10 @@
 5. get rate of dish (provide dish ID)
 6. post rate of dish (provide dish ID, user ID)
 7. post current location
-8. get retailer location
-9. post order paid (provide user ID)
-10. get list of users not paid
+8. post arrival notification
+9. get retailer location
+10. get arrival notification (long poll)
+11. post order paid (provide user ID)
+12. get list of users not paid
+13. post "pick up" notification (provide user ID list)
+14. get whether "pick up" notification triggered (provide user ID)(long poll)
