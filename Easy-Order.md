@@ -19,7 +19,7 @@
 12. get target pickup location (list?)
 
 ### Tab3
-11. post order paid (provide user ID)
-12. get list of users (with whether user has paid) (long poll)
-13. post "pick up" notification (provide user ID list)
-14. get whether "pick up" notification triggered (provide user ID)(long poll)
+13. post order paid (provide user ID)
+14. get list of users (with whether user has paid) (long poll)
+15. post "pick up" notification (provide user ID list)
+16. get whether "pick up" notification triggered (provide user ID)(long poll)
