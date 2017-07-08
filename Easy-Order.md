@@ -1,16 +1,24 @@
 ## Easy Order Wiki!
 
 #### Backend API design
+
+### Tab1
 1. post dish (provide name, price, picture)
 2. get all dish information
 3. post order as a user (provide user ID, [{dish ID: quantity}])
 4. get order amount of dish (provide dish ID)
 5. get rate of dish (provide dish ID)
 6. post rate of dish (provide dish ID, user ID)
+
+### Tab2
 7. post retailer location
 8. get retailer location
 9. post arrival notification (triggered by geofencing)
 10. get arrival notification (long poll)
+11. post target pickup location (list?)
+12. get target pickup location (list?)
+
+### Tab3
 11. post order paid (provide user ID)
 12. get list of users (with whether user has paid) (long poll)
 13. post "pick up" notification (provide user ID list)
