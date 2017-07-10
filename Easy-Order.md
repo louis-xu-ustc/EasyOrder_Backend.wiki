@@ -13,9 +13,12 @@
 ### Tab2
 7. post retailer location
 ```
-http GET http://<server-ip>/backend/locations/0/
+http PUT http://<server-ip>/backend/locations/0/ latitude=<num> longitude=<num>
 ```
 8. get retailer location
+```
+http GET http://<server-ip>/backend/locations/0/
+```
 9. post arrival notification (triggered by geofencing)
 10. get arrival notification (long poll)
 11. post target pickup location (list?)
