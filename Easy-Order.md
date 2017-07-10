@@ -5,13 +5,16 @@
 ### Tab1
 1. post dish (provide name, price, picture)
 2. get all dish information
-3. post order as a user (provide user ID, [{dish ID: quantity}])
+3. post order as a user (provider user ID, [{dish ID: quantity}])
 4. get order amount of dish (provide dish ID)
 5. get rate of dish (provide dish ID)
 6. post rate of dish (provide dish ID, user ID)
 
 ### Tab2
 7. post retailer location
+```
+http GET http://<server-ip>/backend/locations/0/
+```
 8. get retailer location
 9. post arrival notification (triggered by geofencing)
 10. get arrival notification (long poll)
