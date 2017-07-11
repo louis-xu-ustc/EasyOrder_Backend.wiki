@@ -15,13 +15,13 @@
    
    Http request
    ```
-   http PUT http://<server-ip>/backend/locations/0/ latitude=<num> longitude=<num>
+   http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
    ```
 8. get retailer location  
    
    Http request
    ```
-   http GET http://<server-ip>/backend/locations/0/
+   http GET http://<server-ip>/backend/current_location/
    ```
    Json response
    ```
