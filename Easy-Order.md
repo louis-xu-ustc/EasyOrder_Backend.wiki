@@ -14,7 +14,7 @@
 7. update retailer's location  
 Http request  
 ```
-http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
+   http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
 ```
 8. get retailer's location  
 Http request  
