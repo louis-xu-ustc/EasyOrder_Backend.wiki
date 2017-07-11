@@ -45,14 +45,12 @@ http GET http://<server-ip>/backend/notification/<last-timestamp>/
     "modified_at": "1499745017",
     "notification": true
 }
-
 ```
 ```
 // no new notification
 {
     "notification": false
 }
-
 ```
 11. add a pickup location   
 
