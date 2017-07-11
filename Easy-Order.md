@@ -12,12 +12,12 @@
 
 ### Tab2
 7. update retailer's location  
-Http request
+Http request  
 ```
 http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
 ```
 8. get retailer's location  
-Http request
+Http request  
 ```
 http GET http://<server-ip>/backend/current_location/
 ```
@@ -31,7 +31,7 @@ Json response
 9. post arrival notification (triggered by geofencing)
 10. get arrival notification (long poll)
 11. add a pickup location   
-Http request
+Http request  
 ```
 http PUT http://<server-ip>/backend/pickup_locations/ latitude=<num> longitude=<num>
 ```
@@ -39,7 +39,7 @@ http PUT http://<server-ip>/backend/pickup_locations/ latitude=<num> longitude=<
 Http request  
 ```
 http GET http://<server-ip>/backend/pickup_locations/
-```
+```  
 Json response  
 ```
 [
