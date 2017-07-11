@@ -31,18 +31,14 @@ http GET http://<server-ip>/backend/current_location/
 10. get arrival notification (long poll)
 11. add a pickup location   
 
-HTTP request  
 ```
 http PUT http://<server-ip>/backend/pickup_locations/ latitude=<num> longitude=<num>
 ```
 12. get all pickup location  
 
-HTTP request  
 ```
 http GET http://<server-ip>/backend/pickup_locations/
 ```  
-
-JSON response  
 ```
 [
   {
@@ -57,7 +53,6 @@ JSON response
 ```
 13. delete all pickup location  
 
-HTTP request  
 ```
 http DELETE http://<server-ip>/backend/pickup_locations/
 ```
