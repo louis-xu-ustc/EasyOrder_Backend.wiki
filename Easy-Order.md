@@ -28,7 +28,32 @@ http GET http://<server-ip>/backend/current_location/
 }
 ```
 9. post arrival notification (triggered by geofencing)
+
+```
+http PUT http://<server-ip>/backend/notification/ content=<string>
+```
 10. get arrival notification (long poll)
+
+```
+http GET http://<server-ip>/backend/notification/
+http GET http://<server-ip>/backend/notification/<last-timestamp>/
+```
+```
+// there is a new notification
+{
+    "content": "hello",
+    "modified_at": "1499745017",
+    "notification": true
+}
+
+```
+```
+// no new notification
+{
+    "notification": false
+}
+
+```
 11. add a pickup location   
 
 ```
