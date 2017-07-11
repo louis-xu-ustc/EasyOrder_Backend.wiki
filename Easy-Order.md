@@ -34,9 +34,9 @@
 10. get arrival notification (long poll)
 11. add a pickup location
    
-   Http request  
+   Http request
    ```
-   http POST http://<server-ip>/backend/pickup_locations/ latitude=<num> longitude=<num>
+   http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
    ```
 12. get all pickup location
    
