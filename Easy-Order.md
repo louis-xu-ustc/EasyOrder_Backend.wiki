@@ -33,13 +33,13 @@
 9. post arrival notification (triggered by geofencing)
 10. get arrival notification (long poll)
 11. add a pickup location  
-
+   
    Http request  
    ```
    http POST http://<server-ip>/backend/pickup_locations/ latitude=<num> longitude=<num>
    ```
 12. get all pickup location  
-
+   
    Http request  
    ```
    http GET http://<server-ip>/backend/pickup_locations/
@@ -58,7 +58,7 @@
    ]
    ```
 13. delete all pickup location  
-
+   
    Http request  
    ```
    http DELETE http://<server-ip>/backend/pickup_locations/
