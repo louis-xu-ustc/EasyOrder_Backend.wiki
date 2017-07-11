@@ -13,7 +13,7 @@
 ### Tab2
 7. update retailer's location
    
-Http request
+   Http request
    ```
    http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
    ```
