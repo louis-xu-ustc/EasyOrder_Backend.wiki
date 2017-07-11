@@ -12,10 +12,14 @@
 
 ### Tab2
 7. post retailer location
-```
-http PUT http://<server-ip>/backend/locations/0/ latitude=<num> longitude=<num>
-```
-8. get retailer location
+   
+   Http request
+   ```
+   http PUT http://<server-ip>/backend/locations/0/ latitude=<num> longitude=<num>
+   ```
+8. get retailer location  
+   
+   Http request
    ```
    http GET http://<server-ip>/backend/locations/0/
    ```
