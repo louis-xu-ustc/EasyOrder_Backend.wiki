@@ -3,7 +3,7 @@
 #### Backend API design
 
 ### Base URL  
-http://54.202.127.83/backend/
+http://54.202.127.83/backend
 
 ### Tab1
 1. post dish (provide name, price, picture)
@@ -17,12 +17,12 @@ http://54.202.127.83/backend/
 7. update retailer's location  
 
 ```
-http PUT http://<server-ip>/backend/current_location/ latitude=<num> longitude=<num>
+http PUT  <BaseURL>/current_location/ latitude=<num> longitude=<num>
 ```
 8. get retailer's location  
   
 ```
-http GET http://<server-ip>/backend/current_location/
+http GET <BaseURL>/current_location/
 ```
 ```
 {
@@ -33,13 +33,13 @@ http GET http://<server-ip>/backend/current_location/
 9. post arrival notification (triggered by geofencing)
 
 ```
-http PUT http://<server-ip>/backend/notification/ content=<string>
+http PUT <BaseURL>/notification/ content=<string>
 ```
 10. get arrival notification (long poll)
 
 ```
-http GET http://<server-ip>/backend/notification/
-http GET http://<server-ip>/backend/notification/<last-timestamp>/
+http GET <BaseURL>/notification/
+http GET <BaseURL>/notification/<last-timestamp>/
 ```
 ```
 // there is a new notification
@@ -58,12 +58,12 @@ http GET http://<server-ip>/backend/notification/<last-timestamp>/
 11. add a pickup location   
 
 ```
-http PUT http://<server-ip>/backend/pickup_locations/ latitude=<num> longitude=<num>
+http PUT <BaseURL>/pickup_locations/ latitude=<num> longitude=<num>
 ```
 12. get all pickup location  
 
 ```
-http GET http://<server-ip>/backend/pickup_locations/
+http GET <BaseURL>/pickup_locations/
 ```  
 ```
 [
@@ -80,7 +80,7 @@ http GET http://<server-ip>/backend/pickup_locations/
 13. delete all pickup location  
 
 ```
-http DELETE http://<server-ip>/backend/pickup_locations/
+http DELETE <BaseURL>/pickup_locations/
 ```
 ### Tab3
 13. post order paid (provide user ID)
