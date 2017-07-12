@@ -2,6 +2,9 @@
 
 #### Backend API design
 
+### Base URL  
+http://54.202.127.83/backend/
+
 ### Tab1
 1. post dish (provide name, price, picture)
 2. get all dish information
