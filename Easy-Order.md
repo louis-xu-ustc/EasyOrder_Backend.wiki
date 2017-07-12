@@ -7,10 +7,45 @@ http://54.202.127.83/backend
 
 ### Tab1
 1. post dish (provide name, price, picture)
+
+```
+http POST <BaseURL>/dish/ name=<string> price=<int> rate=<float> rateNum=<int> photo=<base64 encoded picture>
+```
+
 2. get all dish information
-3. post order as a user (provider user ID, [{dish ID: quantity}])
-4. get order amount of dish (provide dish ID)
-5. get rate of dish (provide dish ID)
+
+```
+http GET <BaseURL>/dish/
+```
+```
+[
+  {
+    "name":"pizza",
+    "price":20,
+    "rate":3.5,
+    "rateNum":3,
+    "photo":"/media/dishes/33a797d3-913.jpg",
+    "id":1
+  },
+  {
+  ...
+  }
+]
+```
+
+~~get rate of dish (provide dish ID)~~ (Duplicated Function)
+
+3. get/delete certain dish
+
+```
+http GET <BaseURL>/dish/<id>
+```
+```
+http DELETE <BaseURL>/dish/<id>
+```
+
+4. post order as a user (provider user ID, [{dish ID: quantity}])
+5. get order amount of dish (provide dish ID)  
 6. post rate of dish (provide dish ID, user ID)
 
 ### Tab2
