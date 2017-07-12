@@ -6,13 +6,22 @@
 http://54.202.127.83/backend
 
 ### Tab1
-1. post dish (provide name, price, picture)
+1. create new user / *delete user (not safe)*
+
+```
+http POST <BaseURL>/dish/ twitterID=<string> name=<string>
+```
+```
+http DELETE <BaseURL>/dish/ twitterID=<string>
+```
+
+2. post new dish to menu
 
 ```
 http POST <BaseURL>/dish/ name=<string> price=<int> rate=<float> rateNum=<int> photo=<base64 encoded picture>
 ```
 
-2. get all dish information
+3. get all dish information
 
 ```
 http GET <BaseURL>/dish/
@@ -35,7 +44,7 @@ http GET <BaseURL>/dish/
 
 ~~get rate of dish (provide dish ID)~~ (Duplicated Function)
 
-3. get/delete certain dish
+4. get/delete certain dish
 
 ```
 http GET <BaseURL>/dish/<id>
@@ -44,17 +53,24 @@ http GET <BaseURL>/dish/<id>
 http DELETE <BaseURL>/dish/<id>
 ```
 
-4. post order as a user (provider user ID, [{dish ID: quantity}])
-5. get order amount of dish (provide dish ID)  
-6. post rate of dish (provide dish ID, user ID)
+5. post order as a user (provider user ID, [{dish ID: quantity}])
+6. get order amount of dish (provide dish ID)  
+7. post rate of dish (one user can only vote once towards a dish)
+
+```
+http PUT  <BaseURL>/rate/<dish ID> user=<twitterID> rate=<num>
+```
+```
+http DELETE  <BaseURL>/rate/<dish ID> user=<twitterID>
+```
 
 ### Tab2
-7. update retailer's location  
+8. update retailer's location  
 
 ```
 http PUT  <BaseURL>/current_location/ latitude=<num> longitude=<num>
 ```
-8. get retailer's location  
+9. get retailer's location  
   
 ```
 http GET <BaseURL>/current_location/
@@ -65,12 +81,12 @@ http GET <BaseURL>/current_location/
   "longitude":"102"
 }
 ```
-9. post arrival notification (triggered by geofencing)
+10. post arrival notification (triggered by geofencing)
 
 ```
 http PUT <BaseURL>/notification/ content=<string>
 ```
-10. get arrival notification (long poll)
+11. get arrival notification (long poll)
 
 ```
 http GET <BaseURL>/notification/
@@ -90,12 +106,12 @@ http GET <BaseURL>/notification/<last-timestamp>/
     "notification": false
 }
 ```
-11. add a pickup location   
+12. add a pickup location   
 
 ```
 http PUT <BaseURL>/pickup_locations/ latitude=<num> longitude=<num>
 ```
-12. get all pickup location  
+13. get all pickup location  
 
 ```
 http GET <BaseURL>/pickup_locations/
@@ -112,13 +128,13 @@ http GET <BaseURL>/pickup_locations/
   }
 ]
 ```
-13. delete all pickup location  
+14. delete all pickup location  
 
 ```
 http DELETE <BaseURL>/pickup_locations/
 ```
 ### Tab3
-13. post order paid (provide user ID)
-14. get list of users (with whether user has paid) (long poll)
-15. post "pick up" notification (provide user ID list)
-16. get whether "pick up" notification triggered (provide user ID)(long poll)
+15. post order paid (provide user ID)
+16. get list of users (with whether user has paid) (long poll)
+17. post "pick up" notification (provide user ID list)
+18. get whether "pick up" notification triggered (provide user ID)(long poll)
