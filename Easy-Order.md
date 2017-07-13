@@ -58,13 +58,30 @@ http DELETE <BaseURL>/dish/<dishid>
 ```
 http POST <BaseURL>/order/ user=<userid> amount=<num> dish=<dishid>
 ```
-6. get order amount of dish (provide dish ID)  
+6. get order amount of dish (provide dish ID)
+
+```
+http GET <BaseURL>/order/
+```
+```
+[
+  {
+    "dish": 1,
+    "num": 3
+  },
+  {
+    "dish": 2,
+    "num": 0
+  }
+}
+```  
 
 ```
 http GET <BaseURL>/order/<dishid>/
 ```
 ```
 {
+    "dish": 1,
     "num": 3
 }
 ```
