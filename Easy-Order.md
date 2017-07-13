@@ -54,6 +54,10 @@ http DELETE <BaseURL>/dish/<id>
 ```
 
 5. post order as a user (provider user ID, [{dish ID: quantity}])
+
+```
+http POST <BaseURL>/order/ user=<id> amount=<num> dish=<id>
+```
 6. get order amount of dish (provide dish ID)  
 7. post rate of dish (one user can only vote once towards a dish)
 
@@ -135,6 +139,11 @@ http DELETE <BaseURL>/pickup_locations/
 ```
 ### Tab3
 15. post order paid (provide user ID)
+
+```
+http PUT <BaseURL>/order/pay/<userId>/
+```
+
 16. get list of users (with whether user has paid) (long poll)
 17. post "pick up" notification (provide user ID list)
 18. get whether "pick up" notification triggered (provide user ID)(long poll)
