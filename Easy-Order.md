@@ -47,21 +47,21 @@ http GET <BaseURL>/dish/
 4. get/delete certain dish
 
 ```
-http GET <BaseURL>/dish/<id>
+http GET <BaseURL>/dish/<dishid>
 ```
 ```
-http DELETE <BaseURL>/dish/<id>
+http DELETE <BaseURL>/dish/<dishid>
 ```
 
 5. post order as a user (provider user ID, [{dish ID: quantity}])
 
 ```
-http POST <BaseURL>/order/ user=<id> amount=<num> dish=<id>
+http POST <BaseURL>/order/ user=<userid> amount=<num> dish=<dishid>
 ```
 6. get order amount of dish (provide dish ID)  
 
 ```
-http GET <BaseURL>/order/<dish-id>/
+http GET <BaseURL>/order/<dishid>/
 ```
 ```
 {
@@ -71,10 +71,10 @@ http GET <BaseURL>/order/<dish-id>/
 7. post rate of dish (one user can only vote once towards a dish)
 
 ```
-http PUT  <BaseURL>/rate/<dish ID> user=<twitterID> rate=<num>
+http PUT  <BaseURL>/rate/<dishid> user=<twitterID> rate=<num>
 ```
 ```
-http DELETE  <BaseURL>/rate/<dish ID> user=<twitterID>
+http DELETE  <BaseURL>/rate/<dishid> user=<twitterID>
 ```
 
 ### Tab2
