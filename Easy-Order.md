@@ -53,7 +53,7 @@ http GET <BaseURL>/dish/<dishid>
 http DELETE <BaseURL>/dish/<dishid>
 ```
 
-5. post order as a user (provider user ID, [{dish ID: quantity}])
+5. post order specifying dish type and dish amount as a user
 
 ```
 http POST <BaseURL>/order/ user=<userid> amount=<num> dish=<dishid>
@@ -171,5 +171,22 @@ http PUT <BaseURL>/order/pay/<userId>/
 ```
 
 16. get list of users (with whether user has paid) (long poll)
-17. post "pick up" notification (provide user ID list)
-18. get whether "pick up" notification triggered (provide user ID)(long poll)
+
+```
+http GET <BaseURL>/user/
+```
+```
+[
+  {
+    "latitude":"10",
+    "longitude":"102"
+  },
+  {
+    "latitude":"30",
+    "longitude":"-102"
+  }
+]
+```
+
+17. ~~post "pick up" notification (provide user ID list)~~ (Only those unpaid user would long poll for new notification)
+18. ~~get whether "pick up" notification triggered (provide user ID)(long poll)~~
