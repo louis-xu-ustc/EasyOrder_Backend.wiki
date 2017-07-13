@@ -56,7 +56,7 @@ http DELETE <BaseURL>/dish/<dishid>
 5. post order specifying dish type and dish amount as a user
 
 ```
-http POST <BaseURL>/order/ user=<userid> amount=<num> dish=<dishid>
+http POST <BaseURL>/order/ twitterID=<twitterID> amount=<num> dish=<dishid>
 ```
 6. get order amount of dish (provide dish ID)
 
@@ -117,6 +117,8 @@ http GET <BaseURL>/current_location/
 http PUT <BaseURL>/notification/ content=<string>
 ```
 11. get arrival notification (long poll)
+
+    First time GET the notification without timestamp, you would get a notification with its modified time (represented in timestamp). From second REST call (long polling), append timestamp in URI to check whether there is a new notification.
 
 ```
 http GET <BaseURL>/notification/
