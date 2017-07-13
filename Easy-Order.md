@@ -59,6 +59,15 @@ http DELETE <BaseURL>/dish/<id>
 http POST <BaseURL>/order/ user=<id> amount=<num> dish=<id>
 ```
 6. get order amount of dish (provide dish ID)  
+
+```
+http GET <BaseURL>/order/<dish-id>/
+```
+```
+{
+    "num": 3
+}
+```
 7. post rate of dish (one user can only vote once towards a dish)
 
 ```
