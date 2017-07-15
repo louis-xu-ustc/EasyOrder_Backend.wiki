@@ -9,10 +9,10 @@ http://54.202.127.83/backend
 1. create new user / *delete user (not safe)*
 
 ```
-http POST <BaseURL>/dish/ twitterID=<string> name=<string>
+http POST <BaseURL>/user/ twitterID=<string> name=<string>
 ```
 ```
-http DELETE <BaseURL>/dish/ twitterID=<string>
+http DELETE <BaseURL>/user/ twitterID=<string>
 ```
 
 2. post new dish to menu
