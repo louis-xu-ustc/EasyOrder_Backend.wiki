@@ -18,7 +18,7 @@ http DELETE <BaseURL>/user/ twitterID=<string>
 2. post new dish to menu
 
 ```
-http POST <BaseURL>/dish/ name=<string> price=<int> rate=<float> rateNum=<int> photo=<base64 encoded picture>
+http POST <BaseURL>/dish/ name=<string> price=<int> photo=<base64 encoded picture>
 ```
 
 3. get all dish information
