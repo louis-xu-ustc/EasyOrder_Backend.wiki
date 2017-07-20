@@ -58,7 +58,7 @@ http DELETE <BaseURL>/dish/<dishid>
 ```
 http POST <BaseURL>/order/ twitterID=<twitterID> amount=<num> dish=<dishid>
 ```
-6. get order amount of dish (provide dish ID)
+6. get order amount of dish (provide dish ID / twitter ID)
 
 ```
 http GET <BaseURL>/order/
@@ -84,6 +84,22 @@ http GET <BaseURL>/order/<dishid>/
     "dish": 1,
     "num": 3
 }
+```
+
+```
+http GET <BaseURL>/order/user/<twitterID>
+```
+```
+[
+{
+    "dish": "pizza",
+    "price": 10,
+    "amount": 2
+},
+{
+...
+}
+]
 ```
 7. post rate of dish (one user can only vote once towards a dish)
 
