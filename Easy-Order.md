@@ -157,7 +157,7 @@ http GET <BaseURL>/notification/<last-timestamp>/
 12. add a pickup location   
 
 ```
-http PUT <BaseURL>/pickup_locations/ latitude=<num> longitude=<num>
+http POST <BaseURL>/pickup_locations/ latitude=<num> longitude=<num>
 ```
 13. get all pickup location  
 
