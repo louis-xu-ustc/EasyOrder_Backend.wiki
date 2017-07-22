@@ -182,13 +182,24 @@ http GET <BaseURL>/pickup_locations/
 http DELETE <BaseURL>/pickup_locations/
 ```
 ### Tab3
-15. post order paid (provide user ID)
+15. get the client token that is used for braintree payment
 
 ```
-http PUT <BaseURL>/order/pay/<userId>/
+http GET <BaseURL>/payment/client_token/
 ```
 
-16. get list of users (with whether user has paid) (long poll)
+16. place the order 
+
+```
+http POST <BaseURL>/payment/checkout/
+```
+
+```
+// HTTP.body
+payment_method_nonce=%<nonce-generated-locally>&user_id=%<twitter-access=token>
+```
+
+17. get list of users (with whether user has paid) (long poll)
 
 ```
 http GET <BaseURL>/user/
@@ -206,5 +217,5 @@ http GET <BaseURL>/user/
 ]
 ```
 
-17. ~~post "pick up" notification (provide user ID list)~~ (Only those unpaid user would long poll for new notification)
-18. ~~get whether "pick up" notification triggered (provide user ID)(long poll)~~
+18. ~~post "pick up" notification (provide user ID list)~~ (Only those unpaid user would long poll for new notification)
+19. ~~get whether "pick up" notification triggered (provide user ID)(long poll)~~
