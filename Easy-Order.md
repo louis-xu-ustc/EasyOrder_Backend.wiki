@@ -196,12 +196,12 @@ http GET <BaseURL>/user/
 ```
 [
   {
-    "latitude":"10",
-    "longitude":"102"
-  },
+    "twitterID": "1234567890",
+    "name": "jiajie",
+    "paid": True,
+  }
   {
-    "latitude":"30",
-    "longitude":"-102"
+    ...
   }
 ]
 ```
