@@ -58,6 +58,22 @@ http DELETE <BaseURL>/dish/<dishid>
 ```
 http POST <BaseURL>/order/ twitterID=<twitterID> amount=<num> dish=<dishid>
 ```
+```
+http POST <BaseURL>/order/bunch
+
+request data:
+{
+  "twitterID": "21345467",
+  "order": [
+             {
+               "dish": 2,
+               "amount": 1,
+             },
+             ...
+           ]
+}
+```
+
 6. get order amount of dish (provide dish ID / twitter ID)
 
 ```
