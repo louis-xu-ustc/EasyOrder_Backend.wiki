@@ -103,7 +103,25 @@ http GET <BaseURL>/order/<dishid>/
 ```
 
 ```
+Get effective orders (within interval)
 http GET <BaseURL>/order/user/<twitterID>
+```
+```
+[
+{
+    "dish": "pizza",
+    "price": 10,
+    "amount": 2
+},
+{
+...
+}
+]
+```
+
+```
+Get history orders (recent 5)
+http GET <BaseURL>/order/history/<twitterID>
 ```
 ```
 [
